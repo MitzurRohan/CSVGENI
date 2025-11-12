@@ -1,0 +1,5 @@
+{
+  "name": "CSVGENI Microstock AI Metadata Generator",
+  "description": "An application that allowing users to upload media files, generate SEO-optimized titles, descriptions, and keywords using the Google Gemini AI, and export this metadata into a CSV file tailored for various microstock platforms.",
+  "requestFramePermissions": []
+}
